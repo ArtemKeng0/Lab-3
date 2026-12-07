@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#3949AB</color>
+    <color name="primary_variant">#283593</color>
+    <color name="secondary">#00897B</color>
+
+    <color name="board_background">#F5EFE0</color>
+    <color name="board_grid">#BDB09A</color>
+    <color name="board_selected">#55FFC107</color>
+    <color name="icon_background">#263238</color>
+
+    <color name="ball_red">#E53935</color>
+    <color name="ball_green">#43A047</color>
+    <color name="ball_blue">#1E88E5</color>
+    <color name="ball_yellow">#FDD835</color>
+    <color name="ball_purple">#8E24AA</color>
+    <color name="ball_cyan">#00ACC1</color>
+    <color name="ball_orange">#FB8C00</color>
+
+    <!-- The number of items must equal GameEngine.COLORS. -->
+    <array name="ball_colors">
+        <item>@color/ball_red</item>
+        <item>@color/ball_green</item>
+        <item>@color/ball_blue</item>
+        <item>@color/ball_yellow</item>
+        <item>@color/ball_purple</item>
+        <item>@color/ball_cyan</item>
+        <item>@color/ball_orange</item>
+    </array>
+</resources>

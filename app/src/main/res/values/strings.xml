@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lines</string>
+
+    <string name="menu_new_game">New game</string>
+    <string name="menu_language">Language</string>
+
+    <string name="score_format">Score: %1$d</string>
+    <string name="best_format">Best: %1$d</string>
+    <string name="next_balls">Next:</string>
+    <string name="new_game">New game</string>
+    <string name="cancel">Cancel</string>
+    <string name="close">Close</string>
+
+    <string name="board_description">Game board, 9 by 9 cells</string>
+    <string name="next_balls_description">Colours of the next balls</string>
+    <string name="msg_no_path">There is no free path to this cell</string>
+    <plurals name="msg_balls_removed">
+        <item quantity="one">%1$d ball removed (+%2$d)</item>
+        <item quantity="other">%1$d balls removed (+%2$d)</item>
+    </plurals>
+
+    <string name="game_over_title">Game over</string>
+    <string name="game_over_message">The board is full. Your score: %1$d</string>
+    <string name="game_over_new_best">New record! Your score: %1$d</string>
+
+    <!-- Index 0 is "system default"; the others are language names in their own language. -->
+    <string-array name="language_names">
+        <item>System default</item>
+        <item>English</item>
+        <item>Українська</item>
+        <item>Deutsch</item>
+    </string-array>
+</resources>

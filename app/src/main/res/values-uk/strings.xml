@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Лінії</string>
+
+    <string name="menu_new_game">Нова гра</string>
+    <string name="menu_language">Мова</string>
+
+    <string name="score_format">Рахунок: %1$d</string>
+    <string name="best_format">Рекорд: %1$d</string>
+    <string name="next_balls">Далі:</string>
+    <string name="new_game">Нова гра</string>
+    <string name="cancel">Скасувати</string>
+    <string name="close">Закрити</string>
+
+    <string name="board_description">Ігрове поле 9 на 9 клітинок</string>
+    <string name="next_balls_description">Кольори наступних кульок</string>
+    <string name="msg_no_path">До цієї клітинки немає вільного шляху</string>
+    <plurals name="msg_balls_removed">
+        <item quantity="one">Прибрано %1$d кульку (+%2$d)</item>
+        <item quantity="few">Прибрано %1$d кульки (+%2$d)</item>
+        <item quantity="many">Прибрано %1$d кульок (+%2$d)</item>
+        <item quantity="other">Прибрано %1$d кульки (+%2$d)</item>
+    </plurals>
+
+    <string name="game_over_title">Гру завершено</string>
+    <string name="game_over_message">Поле заповнене. Ваш рахунок: %1$d</string>
+    <string name="game_over_new_best">Новий рекорд! Ваш рахунок: %1$d</string>
+
+    <string-array name="language_names">
+        <item>Системна</item>
+        <item>English</item>
+        <item>Українська</item>
+        <item>Deutsch</item>
+    </string-array>
+</resources>
